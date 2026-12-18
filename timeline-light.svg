@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 488" width="900" height="488" role="img" aria-label="Experience and education timeline">
+<title>Experience and education timeline</title>
+<defs>
+<linearGradient id="tllight-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="tllight-ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f2328"/><stop offset="1" stop-color="#57606a"/></linearGradient>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tllight-line{stroke-dasharray:488;stroke-dashoffset:488;animation:tllight-d 2.6s ease-out .2s forwards}
+@keyframes tllight-d{to{stroke-dashoffset:0}}
+.tllight-it{animation:tllight-f .6s ease-out both}
+@keyframes tllight-f{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+.tllight-pulse{animation:tllight-p 2s ease-in-out infinite}
+@keyframes tllight-p{50%{opacity:.2}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.tllight-line{stroke-dashoffset:0}}
+</style>
+<rect width="900" height="488" rx="16" fill="url(#tllight-bg)" stroke="#d0d7de"/>
+<text x="40" y="44" font-size="13" letter-spacing="3" fill="#656d76">EXPERIENCE &amp; EDUCATION</text>
+<path class="tllight-line" d="M64 90 V398" stroke="url(#tllight-ac)" stroke-width="3" fill="none"/>
+<g class="tllight-it" style="animation-delay:0.4s">
+<circle cx="64" cy="90" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/><circle class="tllight-pulse" cx="64" cy="90" r="4" fill="#1f2328" style="animation-delay:0.0s"/>
+<text x="120" y="84" font-size="12" letter-spacing="2" fill="#1f2328">2026 - PRESENT</text>
+<text x="120" y="106" font-size="18" font-weight="700" fill="#1f2328" style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif">TOFAŞ R&amp;D · High Technology Research Lab</text>
+<text x="120" y="128" font-size="14" fill="#57606a">Autonomous Vehicle Software Intern · Bursa</text><text x="120" y="152" font-size="13" fill="#656d76">- CARLA perception, decision-support and vehicle-control software</text><text x="120" y="174" font-size="13" fill="#656d76">- Camera-based object and lane perception; PID, Pure Pursuit, MPC control</text></g>
+<g class="tllight-it" style="animation-delay:1.2000000000000002s">
+<circle cx="64" cy="244" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/><circle class="tllight-pulse" cx="64" cy="244" r="4" fill="#1f2328" style="animation-delay:0.8s"/>
+<text x="120" y="238" font-size="12" letter-spacing="2" fill="#1f2328">COMPETITION</text>
+<text x="120" y="260" font-size="18" font-weight="700" fill="#1f2328" style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif">ARTUN UAV Team · TEKNOFEST</text>
+<text x="120" y="282" font-size="14" fill="#57606a">Flight Software &amp; Computer Vision</text><text x="120" y="306" font-size="13" fill="#656d76">- Autonomous figure-eight mission logic</text><text x="120" y="328" font-size="13" fill="#656d76">- Object detection to find, pick up and place payloads in color-coded zones</text></g>
+<g class="tllight-it" style="animation-delay:2.0s">
+<circle cx="64" cy="398" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/><circle class="tllight-pulse" cx="64" cy="398" r="4" fill="#1f2328" style="animation-delay:1.6s"/>
+<text x="120" y="392" font-size="12" letter-spacing="2" fill="#1f2328">EXPECTED JULY 2027</text>
+<text x="120" y="414" font-size="18" font-weight="700" fill="#1f2328" style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif">Kütahya Dumlupınar University</text>
+<text x="120" y="436" font-size="14" fill="#57606a">B.Sc. Computer Engineering · 4th year · Kütahya</text></g>
+</svg>
