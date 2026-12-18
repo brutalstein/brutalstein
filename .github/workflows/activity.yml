@@ -21,10 +21,10 @@ jobs:
         run: |
           gh api graphql -f login="$LOGIN" -f query='query($login:String!){user(login:$login){contributionsCollection{totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}' > cal.json
       - name: Render SVGs
-        run: python3 scripts/gen.py . cal.json && rm cal.json
+        run: python3 assets/src/gen.py assets cal.json && rm cal.json
       - name: Commit
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -- activity.svg activity-light.svg
+          git add -- assets/activity.svg assets/activity-light.svg
           git diff --cached --quiet || (git commit -m "chore: update activity graphic" && git push)

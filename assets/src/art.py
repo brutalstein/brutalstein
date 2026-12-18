@@ -1,4 +1,4 @@
-"""Procedural 1-bit dither art: hero.gif (animated) and drone.png. Usage: python art.py OUTDIR"""
+"""Procedural 1-bit dither art: hero.gif (animated). Usage: python art.py OUTDIR"""
 import sys, os, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -136,26 +136,9 @@ def to_img(bits, theme):
     return p
 
 
-def drone_still(theme):
-    w, h, s = 110, 80, 4
-    tone = np.zeros((h, w)); ink = np.zeros((h, w), bool)
-    # soft ground shadow
-    yy, xx = np.mgrid[0:h, 0:w]
-    sh = ((xx - 55) / 34.0) ** 2 + ((yy - 70) / 4.0) ** 2 < 1
-    tone[sh] = 0.22
-    drone(tone, ink, 55, 34, 0, scale=1.5)
-    bits = dither(np.clip(tone, 0, 1)) | ink
-    bg, fg = THEMES[theme]
-    im = Image.fromarray((bits * 255).astype(np.uint8), "L").resize((w * s, h * s), Image.NEAREST)
-    p = Image.new("P", im.size); p.putpalette(list(bg) + list(fg) + [0] * 762)
-    p.paste(im.point(lambda v: 1 if v > 127 else 0))
-    return p
-
-
 os.makedirs(out, exist_ok=True)
 frames_bits = [frame(f) for f in range(N)]
 for th in THEMES:
     fr = [to_img(b, th) for b in frames_bits]
     fr[0].save(os.path.join(out, f"hero{th}.gif"), save_all=True, append_images=fr[1:], duration=90, loop=0, optimize=True)
-    drone_still(th).save(os.path.join(out, f"drone{th}.png"), optimize=True)
 print("ok")
